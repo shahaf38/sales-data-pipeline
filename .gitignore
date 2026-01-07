@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+
+# SQLite database
+*.db
+
+# Docker
+*.log
+
+# OS
+.DS_Store
