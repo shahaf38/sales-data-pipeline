@@ -15,6 +15,15 @@ The project is based on a two-service architecture:
 - **runner**: Python service that loads data and runs analyses
 - **sqlite**: SQLite database service with persistent storage via Docker volumes
 
+CSV/API Sources
+        ↓
+ Python ETL Service
+        ↓
+ SQLite Database
+        ↓
+ SQL Analysis Results
+
+
 ## Technologies
 - Python
 - SQLite
@@ -25,6 +34,16 @@ The project is based on a two-service architecture:
 ```bash
 docker compose up --build
 
+
+## Skills Demonstrated
+
+- Data ingestion
+- ETL pipeline
+- SQL analysis
+- Docker orchestration
+- Database modeling
+- Duplicate prevention
+- Data persistence
 
 SQL Analysis
 
